@@ -43,5 +43,11 @@ class MainActivity : ComponentActivity() {
         findViewById<Button>(R.id.btnRecycler).setOnClickListener {
             startActivity(Intent(this, RecyclerViewActivity::class.java))
         }
+        findViewById<Button>(R.id.btnPhotoPicker).setOnClickListener {
+            startActivity(Intent(this, PhotoPickerActivity::class.java))
+        }
+        findViewById<Button>(R.id.btnIntentToolbox).setOnClickListener {
+            startActivity(Intent(this, IntentToolboxActivity::class.java))
+        }
     }
 }

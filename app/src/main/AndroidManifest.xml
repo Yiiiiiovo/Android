@@ -68,6 +68,14 @@
         <activity
             android:name=".RecyclerViewActivity"
             android:exported="false" />
+
+        <activity
+            android:name=".PhotoPickerActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".IntentToolboxActivity"
+            android:exported="false" />
     </application>
 
 </manifest>
