@@ -6,7 +6,7 @@ import android.widget.Button
 import androidx.activity.ComponentActivity
 
 /**
- * 实验2 入口：列出五个实验界面，点击进入对应 Activity。
+ * 实验入口：列出各实验界面，点击进入对应 Activity。
  */
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -27,6 +27,21 @@ class MainActivity : ComponentActivity() {
         }
         findViewById<Button>(R.id.btnCompose).setOnClickListener {
             startActivity(Intent(this, ComposeActivity::class.java))
+        }
+        findViewById<Button>(R.id.btnListView).setOnClickListener {
+            startActivity(Intent(this, ListViewActivity::class.java))
+        }
+        findViewById<Button>(R.id.btnDialog).setOnClickListener {
+            startActivity(Intent(this, DialogActivity::class.java))
+        }
+        findViewById<Button>(R.id.btnMenu).setOnClickListener {
+            startActivity(Intent(this, MenuActivity::class.java))
+        }
+        findViewById<Button>(R.id.btnActionMode).setOnClickListener {
+            startActivity(Intent(this, ActionModeActivity::class.java))
+        }
+        findViewById<Button>(R.id.btnRecycler).setOnClickListener {
+            startActivity(Intent(this, RecyclerViewActivity::class.java))
         }
     }
 }

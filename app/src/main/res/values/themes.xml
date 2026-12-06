@@ -3,6 +3,10 @@
 
     <style name="Theme.MyApplication" parent="android:Theme.Material.Light.NoActionBar" />
 
+    <!-- 实验3 XML 菜单：需要 ActionBar 显示选项菜单 -->
+    <style name="Theme.MenuTest" parent="android:Theme.Material.Light" />
+
+
     <!-- 约束布局实验1：计算器按键样式 -->
     <style name="CalcButton">
         <item name="android:layout_width">0dp</item>
