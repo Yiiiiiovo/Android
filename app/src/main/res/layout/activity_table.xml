@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    表格布局实验：TableLayout + TableRow
+    第 0 列放复选标记，第 1 列放菜单项，第 2 列放快捷键（stretchColumns 拉伸该列并右对齐）
+-->
+<TableLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1A1A1A"
+    android:stretchColumns="2">
+
+    <!-- 标题行，跨 3 列 -->
+    <TableRow android:background="#9E9E9E">
+
+        <TextView
+            android:layout_span="3"
+            android:padding="5dp"
+            android:text="Hello TableLayout"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+    </TableRow>
+
+    <TableRow>
+
+        <TextView
+            android:padding="5dp"
+            android:text="" />
+
+        <TextView
+            android:padding="5dp"
+            android:text="Open..."
+            android:textColor="#CCCCCC"
+            android:textSize="14sp" />
+
+        <TextView
+            android:gravity="end"
+            android:padding="5dp"
+            android:text="Ctrl-O"
+            android:textColor="#CCCCCC"
+            android:textSize="14sp" />
+    </TableRow>
+
+    <TableRow>
+
+        <TextView
+            android:padding="5dp"
+            android:text="" />
+
+        <TextView
+            android:padding="5dp"
+            android:text="Save..."
+            android:textColor="#CCCCCC"
+            android:textSize="14sp" />
+
+        <TextView
+            android:gravity="end"
+            android:padding="5dp"
+            android:text="Ctrl-S"
+            android:textColor="#CCCCCC"
+            android:textSize="14sp" />
+    </TableRow>
+
+    <TableRow>
+
+        <TextView
+            android:padding="5dp"
+            android:text="" />
+
+        <TextView
+            android:padding="5dp"
+            android:text="Save As..."
+            android:textColor="#CCCCCC"
+            android:textSize="14sp" />
+
+        <TextView
+            android:gravity="end"
+            android:padding="5dp"
+            android:text="Ctrl-Shift-S"
+            android:textColor="#CCCCCC"
+            android:textSize="14sp" />
+    </TableRow>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#909090" />
+
+    <TableRow>
+
+        <TextView
+            android:padding="5dp"
+            android:text="X"
+            android:textColor="#CCCCCC"
+            android:textSize="14sp" />
+
+        <TextView
+            android:padding="5dp"
+            android:text="Import..."
+            android:textColor="#CCCCCC"
+            android:textSize="14sp" />
+
+        <TextView
+            android:gravity="end"
+            android:padding="5dp"
+            android:text="" />
+    </TableRow>
+
+    <TableRow>
+
+        <TextView
+            android:padding="5dp"
+            android:text="X"
+            android:textColor="#CCCCCC"
+            android:textSize="14sp" />
+
+        <TextView
+            android:padding="5dp"
+            android:text="Export..."
+            android:textColor="#CCCCCC"
+            android:textSize="14sp" />
+
+        <TextView
+            android:gravity="end"
+            android:padding="5dp"
+            android:text="Ctrl-E"
+            android:textColor="#CCCCCC"
+            android:textSize="14sp" />
+    </TableRow>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#909090" />
+
+    <TableRow>
+
+        <TextView
+            android:padding="5dp"
+            android:text="" />
+
+        <TextView
+            android:padding="5dp"
+            android:text="Quit"
+            android:textColor="#CCCCCC"
+            android:textSize="14sp" />
+    </TableRow>
+
+</TableLayout>
